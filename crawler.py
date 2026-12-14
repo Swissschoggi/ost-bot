@@ -165,7 +165,7 @@ def set_term_for_module(module: dict, moduleContent: dict) -> None:
             else:
                 module["term"] = endSemester
     else:
-        logger.info("%s has no term", module["id"])
+        logger.debug("%s has no term", module["id"])
 
 
 def set_successor_and_predecessor_for_module(module: dict, moduleContent: dict, modules: dict) -> None:
