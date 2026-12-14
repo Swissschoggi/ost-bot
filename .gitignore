@@ -1,6 +1,4 @@
 .env
-docker-compose.yml
-Dockerfile
 __pycache__/
 *.pyc
 .pytest_cache/

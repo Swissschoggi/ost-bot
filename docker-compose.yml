@@ -1,9 +1,14 @@
-version: "3"
 services:
   bot:
-    build: /srv/ost-bot
+    build: .
+    restart: unless-stopped
+    env_file: .env
     volumes:
-      - /srv/ost-bot:/app
-    working_dir: /app
-    env_file: /srv/ost-bot/.env
-    command: python ost-bot.py
+      - bot-data:/app/data
+      - bot-data21:/app/data21
+      - bot-data23:/app/data23
+
+volumes:
+  bot-data:
+  bot-data21:
+  bot-data23:
